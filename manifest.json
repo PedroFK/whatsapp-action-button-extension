@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Botão no WhatsApp Web",
+  "version": "1.0",
+  "description": "Adiciona um botão personalizado no WhatsApp Web",
+  "icons": {
+    "48": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://web.whatsapp.com/*"
+      ],
+      "js": [
+        "config.js",
+        "content.js"
+      ]
+    }
+  ],
+  "permissions": [
+    "scripting"
+  ]
+}
